@@ -1,0 +1,34 @@
+# 依存関係
+/node_modules
+/.pnp
+.pnp.js
+
+# ビルド成果物
+/.next/
+/out/
+/build
+
+# 環境変数（絶対にコミットしないべ！）
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# デバッグログ
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# エディタ
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
